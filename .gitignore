@@ -1,0 +1,13 @@
+*.log
+webots.log
+worlds/.cache/
+controllers/**/build/
+**/__pycache__/
+**/*.pyc
+*.wbproj
+*.tmp
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
